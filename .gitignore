@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+examples/synthetic/
+report.html
+summary.md
+.DS_Store
