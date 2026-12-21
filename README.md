@@ -133,3 +133,7 @@ python tools/build_report.py \
 ```
 
 On real Harbor output, point `--runs` at a folder holding `oracle/`, `nop/` and your agent's run folder. The verifier is expected to print a `GRADED SELECTORS NOT PASSED (n/m)` block followed by the failing selectors; adjust `parse_verifier` if yours differs.
+
+---
+
+By [Shruti Vinod Nair](https://github.com/ShrutiVNair) · Portfolio: [shrutivnair.vercel.app](https://shrutivnair.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shrutivnair/)
